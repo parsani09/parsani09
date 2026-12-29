@@ -1,168 +1,150 @@
-<!-- ================================================= -->
-<!-- PARSANI IRSAD | GITHUB PROFILE README -->
-<!-- ================================================= -->
+
+<!-- ========================================= -->
+<!-- PARSANI IRSAD | MIDNIGHT PLATINUM PROFILE -->
+<!-- ========================================= -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DED5CD,100:25231F&height=210&section=header&text=PARSANI%20IRSAD&fontSize=48&fontColor=FFFDF8&animation=fadeIn&fontAlignY=38&desc=CREATIVE%20DEVELOPER%20%7C%20BUILDING%20DIGITAL%20EXPERIENCES&descAlignY=60&descSize=13" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:08090D,50:141821,100:08090D&height=190&section=header&text=PARSANI%20IRSAD&fontSize=48&fontColor=E8EDF5&fontAlignY=45&desc=DEVELOPER%20%20%7C%20%20CREATOR%20%20%7C%20%20PROBLEM%20SOLVER&descSize=12&descAlignY=68&descColor=8995A7&animation=fadeIn" width="100%" />
 
-<img src="https://github.com/parsani09.png" width="125" style="border-radius:50%;" alt="Parsani Irsad"/>
+<br/>
 
-# Hey, I'm Parsani Irsad 👋
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=3500&pause=1000&color=9AA9BC&center=true&vCenter=true&width=600&lines=Building+digital+experiences.;Turning+ideas+into+real+projects.;Learning.+Building.+Improving.;Welcome+to+my+GitHub." alt="Typing SVG" />
 
-### Frontend Developer | Aspiring Full Stack Developer
+<br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=20&duration=3000&pause=1000&color=A69A88&center=true&vCenter=true&width=550&lines=Creative+Frontend+Developer;Building+Modern+Web+Experiences;Exploring+Node.js+%26+Python;Turning+Ideas+Into+Digital+Products" alt="Typing SVG"/>
-
-<p>
-  <a href="https://github.com/parsani09">
-    <img src="https://img.shields.io/badge/GitHub-Profile-25231F?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://github.com/parsani09?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-Explore-A69A88?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=parsani09&label=PROFILE%20VIEWS&color=756E64&style=flat-square" alt="Profile Views"/>
+<a href="https://github.com/parsani09">
+<img src="https://img.shields.io/badge/GitHub-08090D?style=for-the-badge&logo=github&logoColor=E8EDF5" />
+</a>
+<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20LEARN-151B25?style=for-the-badge&labelColor=08090D&color=263448" />
+<img src="https://komarev.com/ghpvc/?username=parsani09&style=for-the-badge&color=202B3A&label=PROFILE+VIEWS" />
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## `01 / ABOUT ME`
 
-I'm **Parsani Irsad**, a passionate developer interested in creating modern, responsive and interactive digital experiences.
+<img align="right" width="270" src="https://github-readme-stats.vercel.app/api?username=parsani09&show_icons=true&hide_border=true&bg_color=08090D&title_color=E8EDF5&text_color=9AA9BC&icon_color=8FA9CC&ring_color=8FA9CC&rank_icon=github" />
 
-🎓 **Education:** Bachelor of Computer Applications (BCA)
+```yaml
+name: Parsani Irsad
+username: parsani09
+role: Developer & BCA Student
+university: Silver Oak University
+focus:
+  - Web Development
+  - Backend Development
+  - Building Real-World Projects
 
-🏫 **University:** Silver Oak University
+currently_learning:
+  - Advanced JavaScript
+  - Python
+  - Node.js
 
-📚 **Current Status:** 3rd Year | 6th Semester
+mindset: Learn | Build | Improve
+```
 
-💻 **Frontend:** HTML, CSS, JavaScript
+I enjoy creating modern digital products, exploring new technologies and turning ideas into useful applications.
 
-⚙️ **Backend:** Node.js, Python
+My goal is to keep improving my development skills by building practical projects and learning through experimentation.
 
-🚀 **Currently focused on:** Full Stack Development, UI/UX and building practical web projects.
-
-🎯 **Goal:** Become a skilled developer and build meaningful digital products.
+<br clear="right"/>
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## `02 / TECH STACK`
 
 <div align="center">
 
-### Frontend Development
+### Languages
 
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=light" />
+<img src="https://skillicons.dev/icons?i=html,css,js,python&theme=dark" />
 
-### Backend Development
+### Backend & Database
 
-<img src="https://skillicons.dev/icons?i=nodejs,python&theme=light" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" />
 
-### Development Tools
+### Tools & Environment
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" />
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## `03 / GITHUB ANALYTICS`
 
 <div align="center">
 
-### APNASHOES — 3D E-Commerce Platform
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=parsani09&show_icons=true&hide_border=true&bg_color=08090D&title_color=E8EDF5&text_color=9AA9BC&icon_color=8FA9CC" />
 
-A premium sneaker shopping experience featuring interactive 3D product presentation, modern UI/UX, shopping cart and admin management.
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parsani09&layout=compact&hide_border=true&bg_color=08090D&title_color=E8EDF5&text_color=9AA9BC" />
 
-**Technologies:** HTML, CSS, JavaScript, Three.js, Node.js, MongoDB.
+<br/>
 
-### Personal Developer Portfolio
-
-A creative personal portfolio featuring warm monochrome aesthetics, editorial typography and interactive animations.
-
-**Technologies:** HTML, CSS, JavaScript.
-
-</div>
-
-Explore my repositories:
-
-👉 https://github.com/parsani09?tab=repositories
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=parsani09&show_icons=true&theme=transparent&hide_border=true&title_color=756E64&icon_color=A69A88&text_color=756E64&rank_icon=github" alt="GitHub Statistics"/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parsani09&layout=compact&theme=transparent&hide_border=true&title_color=756E64&text_color=756E64" alt="Top Languages"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=parsani09&theme=transparent&hide_border=true&background=08090D&ring=8FA9CC&fire=8FA9CC&currStreakLabel=E8EDF5&sideLabels=9AA9BC&dates=657184&currStreakNum=E8EDF5&sideNums=E8EDF5" />
 
 </div>
 
 ---
 
-## 🔥 Contribution Streak
+## `04 / CONTRIBUTION ACTIVITY`
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=parsani09&theme=transparent&hide_border=true&ring=A69A88&fire=756E64&currStreakLabel=756E64&sideLabels=756E64&dates=999999" width="90%" alt="GitHub Contribution Streak"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=parsani09&bg_color=08090D&color=9AA9BC&line=8FA9CC&point=E8EDF5&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
 
 </div>
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=parsani09&bg_color=00000000&color=756E64&line=A69A88&point=25231F&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
-
-</div>
-
----
-
-## 🎯 Current Focus
-
-- Building responsive and modern websites.
-- Improving JavaScript development.
-- Learning backend development with Node.js.
-- Exploring Python.
-- Understanding databases and APIs.
-- Creating advanced UI/UX experiences.
-- Developing complete full-stack applications.
-
----
-
-## 🤝 Connect With Me
+## `05 / FEATURED PROJECTS`
 
 <div align="center">
 
 <a href="https://github.com/parsani09">
-<img src="https://img.shields.io/badge/GitHub-25231F?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="ADD_YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-25231F?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:YOUR_EMAIL_ADDRESS">
-<img src="https://img.shields.io/badge/Email-25231F?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=parsani09&repo=parsani09&hide_border=true&bg_color=08090D&title_color=E8EDF5&text_color=9AA9BC&icon_color=8FA9CC" />
 </a>
 
 </div>
 
+> More projects coming soon. Follow my GitHub journey to see what I'm building.
+
 ---
+
+## `06 / CURRENT FOCUS`
+
+```text
+[01] Building modern web applications
+[02] Improving backend development skills
+[03] Exploring new technologies
+[04] Creating projects with real-world value
+[05] Consistent learning and experimentation
+```
+
+---
+
+## `07 / CONNECT WITH ME`
 
 <div align="center">
 
-### "Building ideas. Writing code. Creating experiences."
+<a href="https://github.com/parsani09">
+<img src="https://img.shields.io/badge/GitHub-08090D?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:25231F,100:DED5CD&height=110&section=footer" width="100%"/>
+<a href="mailto:parsaniirshad358@gmail.com">
+<img src="https://img.shields.io/badge/Email-08090D?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+</a>
 
-**Thanks for visiting my GitHub profile!**
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:08090D,50:18202D,100:08090D&height=100&section=footer&text=BUILD%20SOMETHING%20MEANINGFUL.&fontSize=18&fontColor=C5D0DF&animation=fadeIn" width="100%" />
+
+<sub>Designed with intention. Built with curiosity. Updated with every project.</sub>
 
 </div>
