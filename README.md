@@ -59,7 +59,7 @@ I'm **Parsani Irsad**, a passionate developer interested in creating modern, res
 
 ### Backend Development
 
-<img src="https://skillicons.dev/icons?i=nodejs,python&theme=light" />
+<img src="https://skillicons.dev/icons?i=nodejs,python,Django&theme=light" />
 
 ### Development Tools
 
