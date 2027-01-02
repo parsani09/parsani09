@@ -10,7 +10,7 @@
 
 # Hey, I'm Parsani Irsad 👋
 
-### Frontend Developer | Aspiring Full Stack Developer
+### backend Developer | Aspiring Full Stack Developer
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=20&duration=3000&pause=1000&color=A69A88&center=true&vCenter=true&width=550&lines=Creative+Frontend+Developer;Building+Modern+Web+Experiences;Exploring+Node.js+%26+Python;Turning+Ideas+Into+Digital+Products" alt="Typing SVG"/>
 
@@ -41,7 +41,7 @@ I'm **Parsani Irsad**, a passionate developer interested in creating modern, res
 
 💻 **Frontend:** HTML, CSS, JavaScript
 
-⚙️ **Backend:** Node.js, Python
+⚙️ **Backend:** Node.js, Python , Django
 
 🚀 **Currently focused on:** Full Stack Development, UI/UX and building practical web projects.
 
